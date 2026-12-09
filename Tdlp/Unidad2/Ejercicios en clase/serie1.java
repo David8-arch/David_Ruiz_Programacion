@@ -47,7 +47,7 @@ public class serie1 {
         Integer fibonacci = 1;
 
         String serie = " ";
-        String seie_i = " ";
+        String serie_1 = " ";
         int signo = 1;
         char signo1 = '+';
 
@@ -58,7 +58,7 @@ public class serie1 {
         fibonacci = serieO.calcularFibonacci(i);
 
         serie = serie + signo1 + impar + "!" + "/" + fibonacci + " ";
-        serie_i = serie serie_i + signo1 + factorial + " ";
+        serie_1 = serie_1 + signo1 + factorial + " ";
         impar = impar + 2;
         signo = signo * -1;
         signo = (signo < 0) ? '-' : '+';
